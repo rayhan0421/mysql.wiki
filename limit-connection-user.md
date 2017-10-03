@@ -1,0 +1,3 @@
+GRANT ... TO 'user1'@'localhost' WITH MAX_USER_CONNECTIONS 0;
+GRANT ... TO 'user2'@'localhost' WITH MAX_USER_CONNECTIONS 5;
+GRANT ... TO 'user3'@'localhost' WITH MAX_USER_CONNECTIONS 20;
